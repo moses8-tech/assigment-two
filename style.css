@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    line-height:1.5;
+    font-family: 'Courier New', Courier, monospace;
+   ;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 4rem;
+}
+
+.card{
+    background-color: bisque;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 3rem;
+    margin:0 auto;
+    width:600px;
+    height:500px;
+    border-radius: 15px;
+ 
+}
+
+.photo{
+    margin:0 auto;
+    border-radius:50%;
+    display:flex;
+    width:250px;
+    height:250px;
+
+}
+a{
+    text-decoration: none;
+    list-style: none;
+}
+.links-buttons{
+    padding: 15px 20px;
+    background-color:blue;
+    border-radius: 15px;
+    color:white;
+
+}
+
+.links{
+    display:flex;
+    justify-content: center;
+    margin-top:1rem;
+    gap:2rem;
+    list-style: none;
+}
